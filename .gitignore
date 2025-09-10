@@ -1,0 +1,149 @@
+# ======================
+# 🔒 MAIN PROJECT .GITIGNORE
+# ======================
+
+# Environment Variables (NEVER UPLOAD THESE!)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+
+# API Keys and Secrets
+config/secrets.json
+secrets/
+*.key
+*.pem
+api_keys.txt
+
+# ======================
+# 📁 BACKEND FILES TO IGNORE
+# ======================
+
+# Python Virtual Environment
+backend/venv/
+backend/env/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/.Python
+backend/pip-log.txt
+backend/pip-delete-this-directory.txt
+
+# Vector Store Data (Generated Files)
+backend/indexes/
+backend/sessions/
+backend/uploads/
+backend/temp/
+backend/*.faiss
+backend/*.pkl
+
+# Python Logs
+backend/logs/
+backend/*.log
+
+# ======================
+# 🎨 FRONTEND FILES TO IGNORE
+# ======================
+
+# Node Modules (HUGE FOLDER - NEVER UPLOAD!)
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Build Output
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+
+# Frontend Cache
+frontend/.cache/
+frontend/.parcel-cache/
+frontend/.vite/
+
+# Frontend Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/lerna-debug.log*
+
+# ======================
+# 🖥️ SYSTEM FILES TO IGNORE
+# ======================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Linux
+*~
+.nfs*
+
+# ======================
+# 🛠️ DEVELOPMENT FILES TO IGNORE
+# ======================
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# ======================
+# 📊 DATA FILES TO IGNORE
+# ======================
+
+# Large Data Files
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.xlsx
+data/
+datasets/
+documents/
+
+# Model Files (Usually Large)
+*.model
+*.bin
+models/
+checkpoints/
+
+# ======================
+# 🔧 CONFIG FILES TO KEEP PRIVATE
+# ======================
+
+# Local Configuration
+config.local.json
+settings.local.json
+*.local.conf
