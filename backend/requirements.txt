@@ -22,4 +22,5 @@ sentence-transformers==2.2.2
 # Utilities
 requests==2.31.0
 tqdm==4.66.1
-pydantic==2.5.0
+pydantic==2.5.3
+pydantic-core==2.14.6
