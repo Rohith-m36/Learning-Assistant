@@ -8,10 +8,8 @@ python-multipart==0.0.6
 langchain==0.1.16
 langchain-community==0.0.32
 langchain-core==0.1.52
-langchain-groq==0.3.8
+langchain-groq==0.0.6      # ✅ older version, matches 0.1.x core
 langchain-huggingface==0.0.3
-
-
 
 # Document processing
 pypdf==3.17.4
@@ -27,4 +25,3 @@ tqdm==4.66.1
 
 # Data validation
 pydantic-core>=2.14.6,<3.0
-
