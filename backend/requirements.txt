@@ -5,13 +5,13 @@ python-dotenv==1.0.0
 python-multipart==0.0.6
 
 # LangChain ecosystem
-# LangChain ecosystem
 langchain==0.1.16
 langchain-community==0.0.32
 langchain-core==0.1.52
-langchain-groq==0.0.3
+langchain-groq==0.3.8
 langchain-huggingface==0.0.3
-langchain-openai==0.0.3
+
+
 
 # Document processing
 pypdf==3.17.4
